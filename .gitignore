@@ -1,0 +1,10 @@
+# Files
+.env
+*.pyc
+*.pyo
+*.pyd
+
+# Folders
+/venv
+/assests*
+__pycache__/
